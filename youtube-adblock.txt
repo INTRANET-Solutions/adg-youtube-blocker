@@ -23,6 +23,7 @@
 #
 0.0.0.0 www.googletagservices.com
 0.0.0.0 www.youtube.com/ytcs/adinteraction
+0.0.0.0 www.youtube.com/pagead/adview
 0.0.0.0 www-googletagmanager.l.google.com
 0.0.0.0 www-google-analytics.l.google.com
 0.0.0.0 www.googleadservices.com
